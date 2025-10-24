@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global styles for the Blenta landing page */
+@layer base {
+  /* Apply Poppins font as the primary font family */
+  body {
+    font-family: 'Poppins', 'Inter', sans-serif;
+    /* Smooth scrolling for better user experience */
+    scroll-behavior: smooth;
+  }
+  
+  /* Remove default margins and ensure full height */
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+  }
+  
+  /* Ensure the root element takes full height */
+  #root {
+    height: 100%;
+  }
+}
+
+@layer components {
+  /* Custom button styles for consistent CTA buttons */
+  .btn-primary {
+    @apply bg-blenta-pink hover:bg-blenta-fuchsia text-blenta-white font-semibold py-4 px-8 rounded-2xl transition-all duration-300 transform hover:scale-105 hover:shadow-2xl;
+  }
+  
+  .btn-secondary {
+    @apply bg-blenta-purple hover:bg-blenta-fuchsia text-blenta-white font-semibold py-4 px-8 rounded-2xl transition-all duration-300 transform hover:scale-105 hover:shadow-2xl;
+  }
+  
+  /* Custom gradient background for sections */
+  .bg-blenta-gradient {
+    background: linear-gradient(135deg, #C70039 0%, #4B0082 100%);
+  }
+  
+  .bg-blenta-gradient-reverse {
+    background: linear-gradient(315deg, #4B0082 0%, #C70039 100%);
+  }
+  
+  /* Custom penguin mascot animations */
+  .penguin-float {
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  .penguin-bounce {
+    animation: bounce-slow 2s infinite;
+  }
+  
+  /* Custom card styles for question cards */
+  .question-card {
+    @apply bg-white rounded-3xl p-6 shadow-2xl transform transition-all duration-300 hover:scale-105;
+  }
+  
+  /* Custom slider container styles */
+  .slider-container {
+    @apply relative overflow-hidden rounded-3xl;
+  }
+  
+  /* Custom text gradient for headings */
+  .text-gradient {
+    background: linear-gradient(135deg, #FF4081 0%, #4B0082 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+@layer utilities {
+  /* Custom scrollbar styling for webkit browsers */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Custom gradient text utilities */
+  .text-blenta-gradient {
+    background: linear-gradient(135deg, #FF4081 0%, #4B0082 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+/* Keyframe animations for penguin mascots */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes bounce-slow {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}

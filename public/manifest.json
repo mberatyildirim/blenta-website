@@ -1,0 +1,15 @@
+{
+  "short_name": "Blenta",
+  "name": "Blenta - The New Language of Chat",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#FF4081",
+  "background_color": "#C70039"
+}
